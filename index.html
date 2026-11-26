@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#120d12">
+  <meta name="description" content="گفت‌وگو با کایل ناکس">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/kyle-icon.png">
+  <link rel="apple-touch-icon" href="assets/kyle-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <title>HEIR OF SHADOWS</title>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="avatar-wrap"><img src="assets/kyle-portrait.png" alt="تصویر کایل"></div>
+      <div class="identity">
+        <div class="name">KYLE KNOX</div>
+        <div class="status"><span class="status-dot"></span><span id="statusText">آماده‌ی گفتگو</span></div>
+      </div>
+      <button class="menu-button" id="clearButton" aria-label="پاک کردن گفتگو" title="گفتگوی جدید">⋯</button>
+    </header>
+
+    <section class="chat" id="chat" aria-live="polite">
+      <div class="date-label">HEIR OF SHADOWS</div>
+      <article class="message kyle">
+        <div class="bubble">بالاخره پیدات شد. داشتم فکر می‌کردم این بار هم قرار است بی‌خبر ناپدید شوی.</div>
+        <div class="time">KYLE</div>
+      </article>
+    </section>
+
+    <div class="notice" id="notice">برای شروع گفتگو، اتصال هوش مصنوعی باید تنظیم شود.</div>
+    <form class="composer" id="composer">
+      <textarea id="messageInput" rows="1" maxlength="2000" placeholder="پیامت رو برای کایل بنویس..." aria-label="پیام"></textarea>
+      <button class="send-button" id="sendButton" type="submit" aria-label="ارسال پیام">➤</button>
+    </form>
+    <footer class="footer">HEIR OF SHADOWS <span>·</span> KYLE KNOX</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

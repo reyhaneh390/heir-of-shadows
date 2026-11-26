@@ -1,0 +1,20 @@
+{
+  "name": "HEIR OF SHADOWS",
+  "short_name": "Heir of Shadows",
+  "description": "گفت‌وگو با کایل ناکس",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100c10",
+  "theme_color": "#120d12",
+  "icons": [
+    {
+      "src": "assets/kyle-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
